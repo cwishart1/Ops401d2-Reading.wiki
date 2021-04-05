@@ -1,0 +1,12 @@
+- Common framework that applies to companies that store customer data
+- Does not insure 100% security but a good starting point
+- Organized around 5 trust principles- 
+- privacy: protect user data
+- security: foundational principle
+- availability: protection of systems as required (uptime)
+- integrity: protection from unauthorized change
+- confidentiality: protection from unauthorized disclosure
+- SOC 1 = Financial Scope.
+- SOC 2 = Information Security Scope.
+- Type I = At a single point in time.
+- Type II = Over the past 6 months.
