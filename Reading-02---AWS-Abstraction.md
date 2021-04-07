@@ -1,0 +1,5 @@
+- Compute Domain- "anything that has CPU and Memory capacity that allows you to run an arbitrary piece of code written in a specific programming language"
+- VM abstraction was the first introduced to AWS
+- The rise of docker made container blow up in popularity
+- Bare metal abstraction aka no abstraction
+- Container abstraction- AWS Fargate
