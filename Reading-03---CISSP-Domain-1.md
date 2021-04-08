@@ -1,5 +1,6 @@
 CISSP Domain 1: Security and Risk Management
 - Goals of a security model-control to support the org, based on risk tolerance cost and benefit
+
 Fundamentals
 - Confidentiality: Prevent unauthorized disclosure
 - Integrity: Detect modification of information
