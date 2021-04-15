@@ -1,0 +1,5 @@
+- DLP: data loss prevention
+- Tools built to mitigate the risk of data loss
+- Protects against misuse and unauthorized access
+- With increase in attacks DLP is more relevant than ever
+- Recomended solution- Digital Guardian, cloud based DLP
