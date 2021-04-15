@@ -1,0 +1,7 @@
+- Public Key Infrastructure (PKI)
+- Authenticates based on certificates
+- Certificate Authority (CA) signs docs associated with keys
+- Common uses include HTTPS, SSH, secure email
+- Weakness are the CAs as they hold all the cards so to speak
+- Certificates can be tampered with
+- SSH Communications Security pioneered PKI
