@@ -1,0 +1,10 @@
+- Intrusion Detection System (IDS)
+- Works like a fire alarm for a network
+- Firewalls block attacks where IDS pushes alerts
+- (+) IDS can be tuned to very specific kinds of traffic
+- (+) Qualify and quantify possible attacks
+- (+) Help keep with regulation
+- (-) Do NOT prevent incidents
+- (-) Requires experienced engineers to administer and maintain
+- (-) Do NOT process encrypted packets
+- (-) False positives
