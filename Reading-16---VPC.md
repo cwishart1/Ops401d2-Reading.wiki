@@ -1,0 +1,6 @@
+- Virtual Private Cloud (VPC)
+- Gives users ability to define and control a virtual network
+- Very versatile, can be changed at a moments notice
+- Redundant systems increase availability 
+- Isolated network increases security
+- Security measures administered via Access Control Lists (ACLs) to defined security groups
