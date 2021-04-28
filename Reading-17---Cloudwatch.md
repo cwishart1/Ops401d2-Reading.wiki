@@ -1,0 +1,4 @@
+- Provides real time monitoring for many services within AWS and on prem as well
+- Stores logs as events similar to windows event viewer
+- Can set custom alerts
+- Alerts can trigger other AWS services such as lambda to have full incident response
