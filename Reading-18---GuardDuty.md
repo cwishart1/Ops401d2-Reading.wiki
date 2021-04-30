@@ -1,0 +1,5 @@
+- Parses logs from various AWS applications to detect possible malicious activity
+- Useable from the console, SDK or HTTPS API
+- Takes logs from VPC, CloudTrail, S3, DNS logs
+- Can set alerts through Amazon Simple Notification Service (SNS)
+- Costs money to maintain but offers free trials
