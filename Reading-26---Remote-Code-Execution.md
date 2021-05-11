@@ -1,0 +1,5 @@
+- Threat analyst avg entry level salary $84,000 per year
+- Powershell is a powerful attack vector for many reasons, one being powershell is a trusted program
+- One possible way to mitigate includes active logging systems to detect such attacks
+- Attack scripts are often obfuscated by encoding
+- MITRE ATT&CK framework is invaluable for classifying attacks.
