@@ -1,0 +1,4 @@
+- Exploit framework used by all types of professionals
+- Open source and modular nature made it a powerful tool for offensive security
+- Many prolific APT groups have also used Empire
+- Modularity can be used to test a multitude of attack vectors, or perform them...
