@@ -6,6 +6,6 @@ General Steps:
 - Runtime Testing – The system undergoes analysis and security testing from an end-user.
 - Code Review – The system code undergoes a detailed review and analysis looking specifically for security vulnerabilities.
 
-
+ZAP:
 - Zed Attack Proxy (ZAP) is know as a MitM proxy, stands between browser and web app
 - Can run scans and interpret results, view alerts
