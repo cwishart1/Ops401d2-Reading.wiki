@@ -1,0 +1,4 @@
+- Suite of tools made by PortSwigger made for webapp pen testing
+- Primary tool is a proxy
+- Can intercept web traffic to reroute or modify packets 
+- Can analyze and identify glaring weaknesses
