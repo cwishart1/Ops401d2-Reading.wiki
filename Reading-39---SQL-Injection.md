@@ -1,0 +1,6 @@
+- Standardized Query Language (SQL): dominant way of managing databases
+- SQL is a full blown language
+- Databases make use of tables, essentially big spreadsheets
+- SQL can query database tables to get huge dump outs or very specific sets of information
+- SQL also adds and manipulates data within the tables
+- Input sanitization is a common safeguard, removing characters like '
